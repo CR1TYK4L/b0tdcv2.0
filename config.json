@@ -1,0 +1,17 @@
+{
+  "levelRoles": {},
+  "ajustes": {
+    "puntosporMensaje": 1,
+    "puntosporVoz": 1,
+    "multiplicadorExp": 1,
+    "prefijo": "!",
+    "canalAnuncios": null,
+    "rolAdmin": null,
+    "rolVIP": null,
+    "multiplicadorVIP": 2,
+    "puntosClaimDiario": 100,
+    "canalJoinLeave": null,
+    "mensajeIP": "🌐 **Información del Servidor**\nIP: No configurada\nUsa `!admin configurar ip <texto>` para personalizar este mensaje."
+  },
+  "comandosPersonalizados": {}
+}
